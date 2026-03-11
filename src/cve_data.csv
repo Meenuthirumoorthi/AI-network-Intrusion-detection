@@ -1,0 +1,5 @@
+id,type,description
+CVE-2024-1234,login,Improper authentication vulnerability allowing brute-force attacks.
+CVE-2024-5678,dos,Denial of Service vulnerability from traffic flooding.
+CVE-2023-7788,login,Weak password hashing leading to credential leaks.
+CVE-2022-9090,dos,Network buffer overflow under high packet load.
